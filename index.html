@@ -259,8 +259,7 @@
       font-weight: 500;
     }
 
-    .trust-icons,
-    .solutions-grid {
+    .trust-icons {
       display: flex;
       flex-wrap: wrap;
       gap: 48px;
@@ -268,18 +267,170 @@
       margin: 48px 0;
     }
 
-    .trust-item,
-    .solution-card {
+    .trust-item {
       text-align: center;
       max-width: 260px;
       flex: 1 1 200px;
     }
 
-    .trust-icon,
-    .solution-icon {
+    .trust-icon {
       font-size: 2.6rem;
       color: #C7B28B;
       margin-bottom: 20px;
+    }
+
+    /* Soluciones Integrales - 2x2 Grid + Banda Contractual */
+    .solutions-subtitle {
+      text-align: center;
+      color: #6B655E;
+      font-size: 1.05rem;
+      max-width: 620px;
+      margin: 0 auto 44px;
+      line-height: 1.6;
+    }
+
+    .solutions-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 28px;
+      max-width: 1080px;
+      margin: 0 auto 28px;
+    }
+
+    .solution-card {
+      background: #FDFBF9;
+      border: 1px solid #EBE5DC;
+      border-radius: 24px;
+      padding: 34px 32px;
+      text-align: left;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+    }
+
+    .solution-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 18px 36px -14px rgba(30, 30, 30, 0.08);
+      border-color: #D8C9AE;
+    }
+
+    .solution-card-header {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 22px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid #EFEAE2;
+    }
+
+    .solution-icon-badge {
+      width: 50px;
+      height: 50px;
+      border-radius: 14px;
+      background: #F5EFE4;
+      color: #A68B5B;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.25rem;
+      flex-shrink: 0;
+    }
+
+    .solution-card h3 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.6rem;
+      font-weight: 600;
+      color: #1E1E1E;
+      line-height: 1.15;
+      margin: 0;
+    }
+
+    .solution-card .elegant-list li {
+      font-size: 0.96rem;
+      margin-bottom: 12px;
+      color: #3F3B37;
+      line-height: 1.55;
+    }
+
+    .solution-card .elegant-list li:last-child {
+      margin-bottom: 0;
+    }
+
+    .contract-guarantee-band {
+      max-width: 1080px;
+      margin: 0 auto;
+      background: linear-gradient(135deg, #FAF6EE 0%, #F5EFE4 100%);
+      border: 1px solid #DFD1B8;
+      border-radius: 24px;
+      padding: 32px 36px;
+    }
+
+    .guarantee-header {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .guarantee-eyebrow {
+      font-size: 0.78rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      font-weight: 600;
+      color: #9A7D4A;
+    }
+
+    .guarantee-header h3 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.55rem;
+      font-weight: 600;
+      color: #1E1E1E;
+      margin: 0;
+      line-height: 1.2;
+    }
+
+    .guarantee-items {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      margin-top: 22px;
+      padding-top: 22px;
+      border-top: 1px solid rgba(199, 178, 139, 0.4);
+    }
+
+    .guarantee-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+    }
+
+    .guarantee-item-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.85);
+      border: 1px solid rgba(199, 178, 139, 0.45);
+      color: #A68B5B;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.95rem;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .guarantee-item strong {
+      display: block;
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: #1E1E1E;
+      margin-bottom: 4px;
+    }
+
+    .guarantee-item p {
+      font-size: 0.88rem;
+      color: #555049;
+      line-height: 1.5;
+      margin: 0;
     }
 
     .region-list {
@@ -736,32 +887,28 @@
       }
 
       .solutions-grid {
-        display: flex;
-        flex-direction: row;
-        flex-wrap: nowrap;
-        overflow-x: auto;
-        scroll-snap-type: x mandatory;
-        -webkit-overflow-scrolling: touch;
-        gap: 16px;
-        padding-bottom: 24px;
-        justify-content: flex-start;
-        scrollbar-width: thin;
-        scrollbar-color: #C7B28B transparent;
-      }
-
-      .solutions-grid::-webkit-scrollbar {
-        height: 6px;
-      }
-
-      .solutions-grid::-webkit-scrollbar-thumb {
-        background: #C7B28B;
-        border-radius: 3px;
+        grid-template-columns: 1fr;
+        gap: 18px;
+        margin-bottom: 20px;
       }
 
       .solution-card {
-        max-width: 85%;
-        flex: 0 0 85%;
-        scroll-snap-align: center;
+        padding: 26px 22px;
+        border-radius: 20px;
+      }
+
+      .solution-card h3 {
+        font-size: 1.4rem;
+      }
+
+      .contract-guarantee-band {
+        padding: 26px 22px;
+        border-radius: 20px;
+      }
+
+      .guarantee-items {
+        grid-template-columns: 1fr;
+        gap: 18px;
       }
 
       .trust-icons {
@@ -781,14 +928,12 @@
         border-radius: 20px;
       }
 
-      .solution-icon,
       .trust-icon {
         font-size: 2rem;
         margin-bottom: 0;
         flex-shrink: 0;
       }
 
-      .solution-card h3,
       .trust-item h3 {
         font-size: 1.15rem;
         margin-bottom: 4px;
@@ -1303,65 +1448,93 @@
         <div class="container">
           <div class="editorial-eyebrow" style="display: block; text-align: center;">Servicios</div>
           <h2 class="section-title" style="text-align: center;">Soluciones Integrales</h2>
-          <div class="solutions-grid" style="align-items: start;">
-            <!-- Inmobiliaria -->
-            <div class="solution-card" style="text-align: left; padding: 40px 32px;">
-              <div class="solution-icon" style="margin-bottom: 24px; text-align: center;"><i
-                  class="fas fa-shield-alt"></i></div>
-              <h3 style="text-align: center; margin-bottom: 24px; font-family: var(--font-title); font-size: 1.4rem;">
-                <strong>Asesoría Inmobiliaria y Legal</strong>
-              </h3>
+          <p class="solutions-subtitle">Acompañamiento legal, financiero y técnico diseñado para resguardar tu patrimonio en cada etapa.</p>
+
+          <div class="solutions-grid">
+            <!-- Gestión Inmobiliaria y Legal -->
+            <div class="solution-card">
+              <div class="solution-card-header">
+                <div class="solution-icon-badge"><i class="fas fa-shield-alt"></i></div>
+                <h3>Gestión Inmobiliaria y Legal</h3>
+              </div>
               <ul class="elegant-list">
-                <li>Gestión inmobiliaria (compraventa y arrendamiento).</li>
-                <li>Estudio de títulos inmobiliarios.</li>
-                <li>Gestión de créditos hipotecarios.</li>
-                <li>Contratos de Promesa y de Compraventa.</li>
-                <li>Subdivisión y regularización de inmuebles.</li>
-                <li>Escrituras de Adjudicación.</li>
-                <li>Gestión de Posesiones Efectivas.</li>
-                <li>Orientación en subsidios.</li>
-                <li>Evaluación en Mutuarias y Compañías de Seguros.</li>
-                <li>Crédito leasing.</li>
+                <li>Compraventa y arrendamiento de propiedades.</li>
                 <li>Tasaciones inmobiliarias precisas.</li>
+                <li>Estudio de títulos, subdivisión y regularización de inmuebles.</li>
+                <li>Contratos de promesa, compraventa y escrituras de adjudicación.</li>
+                <li>Gestión de posesiones efectivas.</li>
               </ul>
             </div>
 
-            <!-- Arquitectura -->
-            <div class="solution-card" style="text-align: left; padding: 40px 32px;">
-              <div class="solution-icon" style="margin-bottom: 24px; text-align: center;"><i
-                  class="fas fa-drafting-compass"></i></div>
-              <h3 style="text-align: center; margin-bottom: 24px; font-family: var(--font-title); font-size: 1.4rem;">
-                <strong>Proyectos de Arquitectura</strong>
-              </h3>
-              <p style="font-size: 0.95rem; color: #5B5752; margin-bottom: 16px; font-weight: 500;">Contratos de
-                prestación de servicios que incluyen:</p>
+            <!-- Financiamiento Inmobiliario -->
+            <div class="solution-card">
+              <div class="solution-card-header">
+                <div class="solution-icon-badge"><i class="fas fa-landmark"></i></div>
+                <h3>Financiamiento Inmobiliario</h3>
+              </div>
+              <ul class="elegant-list">
+                <li>Gestión de créditos hipotecarios.</li>
+                <li>Evaluación en Mutuarias y Compañías de Seguros.</li>
+                <li>Crédito leasing.</li>
+                <li>Orientación en subsidios.</li>
+              </ul>
+            </div>
+
+            <!-- Proyectos de Arquitectura -->
+            <div class="solution-card">
+              <div class="solution-card-header">
+                <div class="solution-icon-badge"><i class="fas fa-drafting-compass"></i></div>
+                <h3>Proyectos de Arquitectura</h3>
+              </div>
               <ul class="elegant-list">
                 <li>Generación de especificaciones técnicas y planos de arquitectura.</li>
                 <li>Planos de especialidades (agua, alcantarillado, pozos, electricidad, gas).</li>
                 <li>Obtención de recepción final municipal.</li>
-                <li>Cronograma y responsabilidad legal de las partes.</li>
-                <li>Reuniones periódicas con propietario.</li>
-                <li>Fijación de precio, pagos y multas por incumplimiento.</li>
               </ul>
             </div>
 
-            <!-- Construcción -->
-            <div class="solution-card" style="text-align: left; padding: 40px 32px;">
-              <div class="solution-icon" style="margin-bottom: 24px; text-align: center;"><i
-                  class="fas fa-hard-hat"></i></div>
-              <h3 style="text-align: center; margin-bottom: 24px; font-family: var(--font-title); font-size: 1.4rem;">
-                <strong>Proyectos de Construcción</strong>
-              </h3>
-              <p style="font-size: 0.95rem; color: #5B5752; margin-bottom: 16px; font-weight: 500;">Contratos de
-                prestación de servicios que aseguran:</p>
+            <!-- Proyectos de Construcción -->
+            <div class="solution-card">
+              <div class="solution-card-header">
+                <div class="solution-icon-badge"><i class="fas fa-hard-hat"></i></div>
+                <h3>Proyectos de Construcción</h3>
+              </div>
               <ul class="elegant-list">
                 <li>Construcción basada en especificaciones técnicas y planos.</li>
                 <li>Determinación estricta de materiales.</li>
-                <li>Cronograma de ejecución y responsabilidades.</li>
                 <li>Asignación de instaladores autorizados (sanitario, eléctrico, gas).</li>
-                <li>Reuniones tripartitas (constructor-propietario-arquitecto).</li>
-                <li>Fijación de precio, pagos y multas por incumplimiento.</li>
               </ul>
+            </div>
+          </div>
+
+          <!-- Banda de Resguardo Contractual -->
+          <div class="contract-guarantee-band">
+            <div class="guarantee-header">
+              <span class="guarantee-eyebrow">Resguardo Contractual Incluido</span>
+              <h3>Contratos de prestación de servicios en Arquitectura y Construcción</h3>
+            </div>
+            <div class="guarantee-items">
+              <div class="guarantee-item">
+                <div class="guarantee-item-icon"><i class="fas fa-calendar-check"></i></div>
+                <div>
+                  <strong>Cronograma y responsabilidades</strong>
+                  <p>Plazos de ejecución y responsabilidad legal de las partes claramente definidos.</p>
+                </div>
+              </div>
+              <div class="guarantee-item">
+                <div class="guarantee-item-icon"><i class="fas fa-users"></i></div>
+                <div>
+                  <strong>Reuniones de seguimiento</strong>
+                  <p>Reuniones periódicas con el propietario y sesiones tripartitas (constructor, propietario y arquitecto).</p>
+                </div>
+              </div>
+              <div class="guarantee-item">
+                <div class="guarantee-item-icon"><i class="fas fa-file-signature"></i></div>
+                <div>
+                  <strong>Precio y garantías</strong>
+                  <p>Fijación de precio, estados de pago y multas por incumplimiento.</p>
+                </div>
+              </div>
             </div>
           </div>
         </div>
